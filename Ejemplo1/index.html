@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViajesHorizonte | Explora el Mundo a tu Manera</title>
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo"><strong>Viajes</strong>Horizonte</a>
+            
+            <button class="mobile-menu-toggle" aria-expanded="false" aria-label="Menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                     <li><a href="pages/contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="#contacto" class="nav-link-cta">Contactar Asesor</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div id="inicio">
+            <section class="hero-section">
+                <div class="container hero-content">
+                    <h1>El mundo te espera. <br><span class="highlight">Descúbrelo a tu manera.</span></h1>
+                    <p>Diseñamos experiencias de viaje a medida. Sin complicaciones.</p>
+                    <div class="search-box-container">
+                        <form class="search-form" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <label>¿A dónde vas?</label>
+                                <input type="text" placeholder="Ej: Bali, París, Tokio" required>
+                            </div>
+                            <div class="form-group">
+                                <label>¿Cuándo?</label>
+                                <input type="date">
+                            </div>
+                            <button type="submit" class="btn-search">Buscar</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <section id="servicios" class="services-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nuestros Servicios Exclusivos</h2>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🗺️</div>
+                        <h3>Tours Personalizados</h3>
+                        <p>Itinerarios a la medida de tus gustos.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🏨</div>
+                        <h3>Alojamiento Premium</h3>
+                        <p>Hoteles con tarifas exclusivas.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🛡️</div>
+                        <h3>Seguro Total</h3>
+                        <p>Asistencia médica 24/7.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="testimonials-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Opiniones reales</h2>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"La organización en Japón fue impecable."</p>
+                        <strong>Carlos Mendoza</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Resolvieron un retraso de vuelo en 15 minutos."</p>
+                        <strong>Sofía Rossi</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container contact-container">
+                <div>
+                    <h2>Inicia tu Solicitud</h2>
+                    <p>Un asesor te responderá en menos de 24 horas.</p>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" action="https://formspree.io/f/xpqvznow">
+                        <div class="form-field">
+                            <label>Nombre completo</label>
+                            <input type="text" required placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div class="form-field">
+                            <label>Correo electrónico</label>
+                            <input type="email" required placeholder="juan@ejemplo.com">
+                        </div>
+                        <div class="form-field">
+                            <label>Mensaje</label>
+                            <textarea rows="3" placeholder="Tu idea de viaje..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Quiero Planear mi Viaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main class="main" style="text-align: center; padding: 20px;">
+        <button id="btnMensaje" class="btn-primary">Mostrar mensaje</button>
+        <p id="mensaje" style="display: none;">Bienvenido a nuesrtra agencia</p>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div><strong>Viajes</strong>Horizonte</div>
+            <div>&copy; 2026 Reservados todos los derechos.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

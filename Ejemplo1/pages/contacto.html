@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViajesHorizonte | Explora el Mundo a tu Manera</title>
+    
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo"><strong>Viajes</strong>Horizonte</a>
+            
+            <button class="mobile-menu-toggle" aria-expanded="false" aria-label="Menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                     <li><a href="pages/contacto.html" class="nav-link">Contacto</a></li>
+                    <li><a href="#contacto" class="nav-link-cta">Contactar Asesor</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="booking-section">
+        <div class="container booking-container">
+            <div class="booking-info">
+                <span class="badge">Próximo Destino</span>
+                <h1 style="text-align: center;">Formulario</h1>
+                <p>Cuéntanos qué tienes en mente y un asesor especialista armará un itinerario a tu medida en menos de 24 horas. ¡Sin compromisos!</p>
+                
+                <ul class="trust-points">
+                    <li>
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>Cotización 100% Gratuita</strong>
+                            <p>Sin cargos ocultos ni sorpresas en el precio.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>Soporte 24/7 en Destino</strong>
+                            <p>Nunca estarás solo durante tu aventura.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="booking-card">
+                <form class="contact-form" novalidate>
+                    <h2 class="form-title">¿A dónde quieres ir?</h2>
+                    
+                    <div class="form-group">
+                        <label for="destino">Destino soñado</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="destino" name="destino" placeholder="Ej. Tokio, París, Riviera Maya..." required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fecha-salida">Fecha ida</label>
+                            <input type="date" id="fecha-salida" name="fecha-salida" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pasajeros">Viajeros</label>
+                            <select id="pasajeros" name="pasajeros" required>
+                                <option value="1">1 Persona</option>
+                                <option value="2" selected>2 Personas</option>
+                                <option value="3">3-4 Personas</option>
+                                <option value="5">Grupo (+5)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="nombre@correo.com" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <span>Empezar a Planificar</span>
+                        <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    
+                    <p class="form-privacy">🔒 Tus datos están seguros y no enviamos spam.</p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div><strong>Viajes</strong>Horizonte</div>
+            <div>&copy; 2026 Reservados todos los derechos.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
